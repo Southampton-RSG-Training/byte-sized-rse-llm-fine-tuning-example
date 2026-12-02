@@ -1,6 +1,7 @@
 accelerate
 click
 datasets
+deepspeed
 protobuf
 sentencepiece
 torch
